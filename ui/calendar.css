@@ -62,8 +62,8 @@
 .qc-number small {font-size:12px;white-space:nowrap;color:color-mix(in srgb,var(--qc-fg) 24%,var(--qc-sub))}
 .qc-festival {display:flex;gap:5px;font-size:12px;line-height:15px;font-weight:550;text-align:left;padding-inline:4px;white-space:nowrap;flex:none}
 .qc-festival span {min-width:0;overflow:hidden;text-overflow:ellipsis}
-.qc-festival span,.qc-selected .qc-date-tag {color:color-mix(in srgb,var(--qc-other) 75%,var(--qc-fg))}
-.qc-festival [data-festive=true],.qc-selected .qc-date-tag[data-festive=true] {color:color-mix(in srgb,var(--qc-exam) 80%,var(--qc-fg))}
+.qc-festival span,.qc-selected .qc-date-tag {color:color-mix(in srgb,#8270eb 62%,var(--qc-fg))}
+.qc-festival [data-festive=true],.qc-selected .qc-date-tag[data-festive=true] {color:color-mix(in srgb,#c89b24 60%,var(--qc-fg))}
 .qc-cell:has(.qc-festival) {row-gap:3px}
 .qc-cell[aria-current=date] b {background:var(--qc-blue);color:var(--dsw-alias-label-primary-foreground,var(--qc-bg))}
 .qc-strips {display:grid;gap:3px;overflow:hidden;text-align:left}
